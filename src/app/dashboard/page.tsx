@@ -2,15 +2,71 @@
 
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
-import {
-    currentUser,
-    trustFactors,
-    activeLoans,
-    loanHistory,
-    vouchers,
-} from "@/lib/mockData";
 
 export default function Dashboard() {
+    // User data - replace with API call when backend is ready
+    const currentUser = {
+        name: "Priya Mehta",
+        occupation: "Vegetable Vendor",
+        location: "Nashik, Maharashtra",
+        trustScore: 82,
+        grade: "A",
+        totalBorrowed: 47000,
+        totalRepaid: 32000,
+        vouchers: 5,
+    };
+
+    const trustFactors = [
+        { label: "Utility Payments", score: 88, color: "#00e5a0", weight: "25%" },
+        { label: "Community Trust", score: 79, color: "#3b7fff", weight: "30%" },
+        { label: "Trade Network", score: 85, color: "#f5a623", weight: "20%" },
+        { label: "Repay History", score: 92, color: "#00e5a0", weight: "15%" },
+        { label: "Social Vouching", score: 70, color: "#c084fc", weight: "10%" },
+    ];
+
+    const activeLoans = [
+        {
+            id: "l1",
+            lender: "Ravi Sharma",
+            amount: 15000,
+            disbursed: "March 1, 2025",
+            term: "6 months",
+            interestRate: 8.5,
+            repaid: 7500,
+            nextDue: "June 1, 2025",
+            nextAmount: 2500,
+            status: "active",
+            contractHash: "0x4a2f...e391",
+            milestones: [
+                { month: "March", amount: 2500, paid: true, date: "Mar 1" },
+                { month: "April", amount: 2500, paid: true, date: "Apr 1" },
+                { month: "May", amount: 2500, paid: true, date: "May 1" },
+                { month: "June", amount: 2500, paid: false, date: "Jun 1" },
+                { month: "July", amount: 2500, paid: false, date: "Jul 1" },
+                { month: "August", amount: 2500, paid: false, date: "Aug 1" },
+            ],
+        },
+    ];
+
+    const loanHistory = [
+        {
+            id: "lh1",
+            purpose: "Stock Expansion",
+            lender: "Ravi Sharma",
+            amount: 15000,
+            date: "March 2025",
+            status: "active",
+        },
+    ];
+
+    const vouchers = [
+        { id: "v1", name: "Rajan Kumar", occupation: "Grain Merchant", score: 88, relation: "Market neighbour, 3 years" },
+        { id: "v2", name: "Sunita Devi", occupation: "Flower Vendor", score: 76, relation: "Same market, 2 years" },
+        { id: "v3", name: "Karthik S.", occupation: "Fruit Seller", score: 81, relation: "Childhood friend" },
+        { id: "v4", name: "Meena Verma", occupation: "Dairy Farmer", score: 74, relation: "Neighbour, 5 years" },
+        { id: "v5", name: "Arjun Patel", occupation: "Tea Stall Owner", score: 79, relation: "Market neighbour, 1 year" },
+    ];
+
     const repaidPercent = Math.round(
         (activeLoans[0].repaid / activeLoans[0].amount) * 100
     );
