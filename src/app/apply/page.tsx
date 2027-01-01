@@ -144,7 +144,7 @@ export default function ApplyPage() {
           {step === 2 && (
             <div className="space-y-8">
               <div>
-                <h2 className="text-3xl font-bold text-white mb-2">What's the loan for?</h2>
+                <h2 className="text-3xl font-bold text-white mb-2">What&apos;s the loan for?</h2>
                 <p className="text-gray-400">Tell us how you plan to use the loan</p>
               </div>
 
@@ -232,7 +232,7 @@ export default function ApplyPage() {
                   <div>
                     <p className="text-white font-bold">Ready to apply!</p>
                     <p className="text-gray-400 text-sm mt-1">
-                      Your application will be reviewed by community lenders. You'll be matched based on your trust score and loan requirements.
+                      Your application will be reviewed by community lenders. You&apos;ll be matched based on your trust score and loan requirements.
                     </p>
                   </div>
                 </div>

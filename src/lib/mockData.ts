@@ -19,13 +19,3 @@
  * 
  * Reference: Keep this file for documentation of old data structures only.
  */
-
-// Example data structure for reference (no longer exported)
-const EXAMPLE_USER = {
-    id: "u1",
-    name: "User Name",
-    occupation: "Occupation",
-    location: "City, State",
-    trustScore: 82,
-    grade: "A",
-};

@@ -16,10 +16,6 @@ export default function ScorePage() {
     { label: "Social Vouching", score: 70, color: "#c084fc", weight: "10%", description: "Community vouches" },
   ];
 
-  const overallScore = Math.round(
-    (88 * 0.25 + 79 * 0.3 + 85 * 0.2 + 92 * 0.15 + 70 * 0.1)
-  );
-
   return (
     <main className="min-h-screen bg-[#0a0d12]">
       {/* Header */}

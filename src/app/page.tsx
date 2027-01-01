@@ -40,7 +40,7 @@ export default function Home() {
 
         <p className="text-gray-400 text-lg md:text-xl max-w-2xl mb-12 leading-relaxed">
           Bharosa replaces your CIBIL score with something more powerful —
-          your community's trust. If your neighbours vouch for you,
+          your community&apos;s trust. If your neighbours vouch for you,
           you deserve a loan.
         </p>
 
@@ -130,9 +130,9 @@ export default function Home() {
             🥬
           </div>
           <blockquote className="text-2xl md:text-3xl text-white font-medium leading-relaxed mb-12">
-            "I sell vegetables every day, always pay my debts, and everyone
+            &quot;I sell vegetables every day, always pay my debts, and everyone
             in my market knows me. The bank said no because I had no credit
-            history. Bharosa said yes because my community vouched for me."
+            history. Bharosa said yes because my community vouched for me.&quot;
           </blockquote>
           <div>
             <div className="text-[#00e5a0] font-bold text-lg">Priya Mehta</div>
@@ -143,7 +143,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="px-6 md:px-8 py-12 border-t border-white/10 text-center text-gray-500 text-sm">
-        © 2025 Bharosa · Built for India's informal economy · Powered by Polygon zkEVM
+        © 2025 Bharosa · Built for India&apos;s informal economy · Powered by Polygon zkEVM
       </footer>
 
     </main>
